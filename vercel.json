@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/claim-reward-Vatar",
+      "destination": "/api/claim-reward-Vatar"
+    }
+  ]
+}
